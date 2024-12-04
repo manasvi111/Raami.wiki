@@ -22,7 +22,7 @@ Welcome to the **Raami Project Wiki**, the central repository for all documentat
 ---
 
 ## **Project Links**
-- **Live Project**: [[Raami Live](dgl409.mthakkar.imgd.ca)]  
+- **Live Project**: [[Raami Live](https://dgl409.mthakkar.imgd.ca/)]  
 - **GitHub Repository**: [[Raami Codebase](https://github.com/manasvi111/Raami)]  
 
 ---
