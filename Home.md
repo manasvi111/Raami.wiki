@@ -21,39 +21,9 @@ Welcome to the **Raami Project Wiki**, the central repository for all documentat
 
 ---
 
-## **Contents**
-This Wiki is divided into the following sections for easy navigation:
-
-### **Development Documentation**
-- [[Project Overview](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[Technologies Used](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[Development Timeline](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[Task Management](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-
-### **User Documentation**
-- [[Getting Started](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[User Dashboard Features](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[Vendor Directory](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[Admin Panel Overview](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-
-### **SEO Strategy**
-- [[Keyword Research](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[SEO Tools and Implementation](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[Google Analytics Reports](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-
-### **Challenges and Solutions**
-- [[Project Challenges](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[Risk Mitigation Strategies](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-
-### **Future Enhancements**
-- [[Proposed Features](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-- [[Scaling and Marketing Plans](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)
-
----
-
 ## **Project Links**
-- **Live Project**: [[Raami Live](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)  
-- **GitHub Repository**: [[Raami Codebase](https://chatgpt.com/c/672fb869-cd60-8003-b6d1-ad34ae5d5471#)](#)  
+- **Live Project**: [[Raami Live](dgl409.mthakkar.imgd.ca)](#)  
+- **GitHub Repository**: [[Raami Codebase]()](#)  
 
 ---
 
