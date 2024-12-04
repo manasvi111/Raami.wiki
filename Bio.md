@@ -43,6 +43,6 @@ I aim to specialize further in **digital marketing**, focusing on:
 ---
 
 ## **Connect with Me**
-- **Portfolio**: [[Manasvi Thakkar’s Portfolio](https://manasvithakkar.journoportfolio.com/)](https://manasvithakkar.journoportfolio.com/)  
-- **GitHub**: [[manasvi111](https://github.com/manasvi111)](https://github.com/manasvi111)  
-- **LinkedIn**: [[Manasvi Thakkar](https://www.linkedin.com/in/manasvi-thakkar-b85a9220a/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)]
+- **Portfolio**: [Manasvi Thakkar’s Portfolio](https://manasvithakkar.journoportfolio.com/)
+- **GitHub**: [manasvi111](https://github.com/manasvi111)
+- **LinkedIn**: [Manasvi Thakkar](https://www.linkedin.com/in/manasvi-thakkar-b85a9220a/)
