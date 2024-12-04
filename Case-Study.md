@@ -7,8 +7,7 @@ My expertise spans SEO, web development, and digital design, backed by a **Bache
 The **Raami Project** exemplifies these skills, combining technical expertise and strategic vision to deliver a seamless and impactful wedding planning solution.
 
 ### **Image**
-- File name: manasvi_thakkar_profile.png
-- Dimensions: 1200 x 1200 px
+- File name: manasvi_thakkar_profile.png (Profile Photo)
 
 ## **2. Project Summary**
 
@@ -17,7 +16,7 @@ The **Raami Project** exemplifies these skills, combining technical expertise an
 The platform incorporates cutting-edge web technologies like **PHP**, **MySQL**, **HTML**, **CSS**, and **JavaScript**, along with SEO-optimized content and Google Analytics for performance monitoring. The admin panel ensures quality control by approving vendor submissions, while real-time features like the progress tracker enhance the user experience. Explore Raami’s [[Live Demo](https://dgl409.mthakkar.imgd.ca/)] or the [[GitHub Repository](https://github.com/manasvi111)](https://github.com/manasvi111).
 
 ### **Image**
-- File name: Raami_hero.png
+- File name: Raami_hero.png (Raami homepage hero section)
 
 ## **3. Process**
 
@@ -36,6 +35,10 @@ The design phase focused on usability and responsiveness:
 - Created mood boards to finalize color schemes and typography.
 - Iterated on designs using Figma to ensure seamless user flow.
 
+### **Image**
+- File name: (Mobile view and key features zoomed in)
+
+
 ### **5. Development**
 
 The development phase included:
@@ -51,7 +54,7 @@ Key Milestones:
 
 **Image Ideas**:
 - Code snippets for AJAX and PHP logic.
-- Screenshot of the vendor directory or admin panel.
+- Screenshot of the admin panel displaying vendor requests and approvals.
 
 ### **6. Testing and Iteration**
 
@@ -61,4 +64,5 @@ Conducted extensive testing:
 - Google Analytics integration to monitor user engagement and SEO performance.
 
 **Image Ideas**:
-- Google Analytics reports for performance metrics.
+- Google Analytics report screenshot showing user engagement data.
+- Screenshot of the live progress tracker or budget management feature.
