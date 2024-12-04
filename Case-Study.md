@@ -10,15 +10,11 @@ The **Raami Project** exemplifies these skills, combining technical expertise an
 - File name: manasvi_thakkar_profile.png
 - Dimensions: 1200 x 1200 px
 
----
-
 ## **2. Project Summary**
 
 **Raami** is a user-friendly wedding planning platform designed to streamline the often overwhelming process of organizing a wedding. With tools like personalized checklists, budget trackers, and a categorized vendor directory, Raami eliminates the need for traditional, costly planners by providing a centralized solution accessible anytime, anywhere.
 
 The platform incorporates cutting-edge web technologies like **PHP**, **MySQL**, **HTML**, **CSS**, and **JavaScript**, along with SEO-optimized content and Google Analytics for performance monitoring. The admin panel ensures quality control by approving vendor submissions, while real-time features like the progress tracker enhance the user experience. Explore Raami’s [[Live Demo](https://dgl409.mthakkar.imgd.ca/)] or the [[GitHub Repository](https://github.com/manasvi111)](https://github.com/manasvi111).
-
----
 
 ## **3. Process**
 
@@ -30,17 +26,15 @@ The project started with identifying key challenges in traditional wedding plann
 
 The research phase laid the foundation for building a solution-focused platform tailored to users’ needs. 
  
----
-
 ### **4. Design**
+
 The design phase focused on usability and responsiveness:
 - Developed a clean, modern UI with Bootstrap.
 - Created mood boards to finalize color schemes and typography.
 - Iterated on designs using Figma to ensure seamless user flow.
 
----
-
 ### **5. Development**
+
 The development phase included:
 - Building the frontend with HTML, CSS, and JavaScript for responsiveness and interactivity.
 - Backend integration using PHP and MySQL for user data management and task tracking.
@@ -56,9 +50,8 @@ Key Milestones:
 - Code snippets for AJAX and PHP logic.
 - Screenshot of the vendor directory or admin panel.
 
----
-
 ### **6. Testing and Iteration**
+
 Conducted extensive testing:
 - User testing for feedback on navigation and layout.
 - Real-time data validation for task and budget tracking.
