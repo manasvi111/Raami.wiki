@@ -16,6 +16,9 @@ The **Raami Project** exemplifies these skills, combining technical expertise an
 
 The platform incorporates cutting-edge web technologies like **PHP**, **MySQL**, **HTML**, **CSS**, and **JavaScript**, along with SEO-optimized content and Google Analytics for performance monitoring. The admin panel ensures quality control by approving vendor submissions, while real-time features like the progress tracker enhance the user experience. Explore Raami’s [[Live Demo](https://dgl409.mthakkar.imgd.ca/)] or the [[GitHub Repository](https://github.com/manasvi111)](https://github.com/manasvi111).
 
+### **Image**
+- File name: Raami_hero.png
+
 ## **3. Process**
 
 ### **Planning and Research**  
